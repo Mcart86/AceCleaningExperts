@@ -797,7 +797,7 @@ home_body = f"""
 <section class="c-hero">
   <div class="c-grid">
     <div>
-      <h1>The <em>Ace</em> up your sleeve for clean floors.</h1>
+      <h1>Your Family's Home Deserves a Family You Can Trust</h1>
       <p>Carpet, tile and upholstery cleaning from a veteran-owned South Jersey family, 40+ years running. No upsells, no runaround.</p>
       <a class="c-btn red" href="/contact/">Get Free Quote</a><a class="c-btn" href="tel:{PHONE_TEL}">Call {PHONE}</a>
     </div>

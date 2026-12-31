@@ -1044,7 +1044,7 @@ body:has(.c-hero) main h2{font-size:clamp(2.2rem,4.6vw,3.8rem)!important;font-we
 .c-hero{background:linear-gradient(112deg,var(--charcoal) 58%,var(--red) 58%);color:#fff;position:relative;overflow:hidden;padding:72px 0 88px!important}
 .c-hero:before{content:"\2660";position:absolute;left:-40px;bottom:-190px;font-size:560px;line-height:1;color:rgba(255,255,255,.05)}
 .c-grid{position:relative;max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.c-grid h1{font:900 clamp(2.8rem,6vw,5.2rem)/.98 var(--font-display);margin:0 0 22px;color:#fff}
+.c-grid h1{font:900 clamp(2.5rem,4.6vw,4rem)/1.05 var(--font-display);margin:0 0 22px;color:#fff}
 .c-grid h1 em{color:var(--red);font-style:normal}
 .c-grid p{font-size:1.15rem;max-width:30em}
 .c-card{background:#fff;border-radius:18px;padding:52px 14px;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative}
@@ -1057,3 +1057,9 @@ body:has(.c-hero) main h2{font-size:clamp(2.2rem,4.6vw,3.8rem)!important;font-we
 #before-after [class*=card] *{color:var(--charcoal)}
 #meet-ace{background:var(--red);color:#fff}#meet-ace h2,#meet-ace p{color:#fff}#meet-ace .eyebrow{color:#fff}#meet-ace .btn{background:#fff;color:var(--charcoal)}
 @media(max-width:800px){.c-hero{background:var(--charcoal)}.c-grid{grid-template-columns:1fr}}
+
+/* Carpet texture on homepage section backgrounds */
+body:has(.c-hero) main section,body:has(.c-hero) .site-footer,body:has(.c-hero) .quote-strip-card{background-image:url("/images/carpet-texture.png")}
+body:has(.c-hero) main section.c-hero{background-image:url("/images/carpet-texture.png"),linear-gradient(112deg,var(--charcoal) 58%,var(--red) 58%)}
+@media(max-width:800px){body:has(.c-hero) main section.c-hero{background-image:url("/images/carpet-texture.png")}}
+body:has(.c-hero) main section.cta-band{background-image:url("/images/carpet-texture.png"),linear-gradient(125deg,var(--charcoal) 18%,var(--red) 18%)}
