@@ -1063,3 +1063,15 @@ body:has(.c-hero) main section,body:has(.c-hero) .site-footer,body:has(.c-hero) 
 body:has(.c-hero) main section.c-hero{background-image:url("/images/carpet-texture.png"),linear-gradient(112deg,var(--charcoal) 58%,var(--red) 58%)}
 @media(max-width:800px){body:has(.c-hero) main section.c-hero{background-image:url("/images/carpet-texture.png")}}
 body:has(.c-hero) main section.cta-band{background-image:url("/images/carpet-texture.png"),linear-gradient(125deg,var(--charcoal) 18%,var(--red) 18%)}
+
+/* Homepage: merged "People Behind Ace" section */
+#meet-ace .benefit-item strong,#meet-ace .benefit-item span{color:#fff}
+#meet-ace .benefit-grid{margin:26px 0}
+#meet-ace .area-line{font-size:1rem}
+#meet-ace .btn{background:#fff;color:var(--charcoal);margin:0 8px 8px 0}
+/* Homepage: pinned call button on phones */
+.call-bar{display:none}
+@media(max-width:800px){
+.call-bar{display:flex;align-items:center;justify-content:center;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:998;background:var(--red);color:#fff;font-weight:800;font-size:18px;padding:15px 15px calc(15px + env(safe-area-inset-bottom));border-top:2px solid #fff}
+.call-bar svg{width:20px;height:20px}
+body:has(.call-bar){padding-bottom:64px}}

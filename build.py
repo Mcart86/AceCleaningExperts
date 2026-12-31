@@ -794,6 +794,7 @@ print("build.py scaffold loaded")
 
 # ============================================================== HOME ====
 home_body = f"""
+<a class="call-bar" href="tel:{PHONE_TEL}">{icon('phone')} Call {PHONE}</a>
 <section class="c-hero">
   <div class="c-grid">
     <div>
@@ -871,27 +872,6 @@ home_body = f"""
 
 {card_divider()}
 
-<section id="why-ace">
-  <div class="wrap why-row">
-    <div class="card-fan">
-      <img loading="lazy" src="/images/why-ace-team.webp" alt="Ace Cleaning Experts owner and family in front of the company van" class="why-ace-photo">
-    </div>
-    <div>
-      <span class="eyebrow">Why South Jersey Chooses Ace</span>
-      <h2>Experience. Integrity. Results You Can Count On.</h2>
-      <p class="lede" style="font-size:1.05rem;">We've been doing this for 40+ years &mdash; not because it's trendy, but because South Jersey homes and businesses keep calling us back.</p>
-      <div class="benefit-grid">
-        <div class="benefit-item"><span class="b-icon">{icon('shield')}</span><div><strong>Veteran-Owned</strong><span>Proudly served our country. Now proudly serving you.</span></div></div>
-        <div class="benefit-item"><span class="b-icon">{icon('users')}</span><div><strong>Experienced Technicians</strong><span>Trained and experienced in the latest techniques.</span></div></div>
-        <div class="benefit-item"><span class="b-icon">{icon('home')}</span><div><strong>Family-Owned &amp; Operated</strong><span>Local, honest and committed to our community.</span></div></div>
-        <div class="benefit-item"><span class="b-icon">{icon('check')}</span><div><strong>Satisfaction Guaranteed</strong><span>If you're not happy, we'll make it right.</span></div></div>
-        <div class="benefit-item"><span class="b-icon">{icon('droplet')}</span><div><strong>Professional Equipment</strong><span>Truck-mounted systems for a deeper clean.</span></div></div>
-        <div class="benefit-item"><span class="b-icon">{icon('star')}</span><div><strong>40+ Years Experience</strong><span>Serving South Jersey since 1983.</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section style="background:var(--gray);">
   <div class="wrap">
     <div class="section-head center">
@@ -942,24 +922,19 @@ home_body = f"""
       <span class="eyebrow">Meet Ace</span>
       <h2>The People Behind Ace</h2>
       <p class="lede">Veteran-owned and family-operated, serving South Jersey for 40+ years. The person who quotes your job is accountable for the crew that shows up to do it &mdash; no corporate hand-offs, no call centers.</p>
-      <p style="margin:22px 0 0;"><a href="/about-us/" class="btn btn-outline">Learn More About Us {icon('arrow')}</a></p>
+      <div class="benefit-grid">
+        <div class="benefit-item"><span class="b-icon">{icon('shield')}</span><div><strong>Veteran-Owned</strong><span>Proudly served our country. Now proudly serving you.</span></div></div>
+        <div class="benefit-item"><span class="b-icon">{icon('users')}</span><div><strong>Experienced Technicians</strong><span>Trained and experienced in the latest techniques.</span></div></div>
+        <div class="benefit-item"><span class="b-icon">{icon('home')}</span><div><strong>Family-Owned &amp; Operated</strong><span>Local, honest and committed to our community.</span></div></div>
+        <div class="benefit-item"><span class="b-icon">{icon('check')}</span><div><strong>Satisfaction Guaranteed</strong><span>If you're not happy, we'll make it right.</span></div></div>
+        <div class="benefit-item"><span class="b-icon">{icon('droplet')}</span><div><strong>Professional Equipment</strong><span>Truck-mounted systems for a deeper clean.</span></div></div>
+        <div class="benefit-item"><span class="b-icon">{icon('star')}</span><div><strong>40+ Years Experience</strong><span>Serving South Jersey since 1983.</span></div></div>
+      </div>
+      <p class="area-line">Home base in Sewell, Deptford and Haddonfield, with crews across Gloucester and Camden counties and beyond.</p>
+      <p style="margin:22px 0 0;"><a href="/about-us/" class="btn btn-outline">Learn More About Us {icon('arrow')}</a> <a href="/service-areas/" class="btn btn-outline">View All Service Areas</a></p>
     </div>
     <div class="card-fan">
       <img loading="lazy" src="/images/meet-ace-team-v2.webp" alt="The Ace Cleaning Experts family washing the company van together" class="meet-ace-photo">
-    </div>
-  </div>
-</section>
-
-<section style="background:var(--gray);" id="areas">
-  <div class="wrap area-row">
-    <div>
-      <span class="eyebrow">Where We Work</span>
-      <h2>Proudly Serving South Jersey</h2>
-      <p class="lede">Home base in Sewell, Deptford and Haddonfield &mdash; with crews out across Gloucester and Camden counties, and beyond, every week.</p>
-      <p style="margin-top:26px;"><a href="/service-areas/" class="btn btn-primary">View All Service Areas</a></p>
-    </div>
-    <div class="card-fan">
-      <img loading="lazy" src="/images/team-sponsor-jersey-v1.webp" alt="Ace Cleaning Experts logo on the back of a sponsored local youth baseball team jersey" class="area-badge">
     </div>
   </div>
 </section>
