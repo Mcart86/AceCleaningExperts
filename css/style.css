@@ -1036,3 +1036,24 @@ footer.site-footer a:hover { color: var(--white); }
   .areas-bridge-copy { padding: 56px 28px; }
   .areas-bridge-art { height: 220px; }
 }
+
+/* ===== Homepage: Bold Ace ===== */
+body:has(.c-hero){--radius:4px;--radius-sm:3px;--charcoal-70:rgba(30,30,30,.84)}
+body:has(.c-hero) h1,body:has(.c-hero) h2{letter-spacing:-.02em}
+body:has(.c-hero) main h2{font-size:clamp(2.2rem,4.6vw,3.8rem)!important;font-weight:900}
+.c-hero{background:linear-gradient(112deg,var(--charcoal) 58%,var(--red) 58%);color:#fff;position:relative;overflow:hidden;padding:72px 0 88px!important}
+.c-hero:before{content:"\2660";position:absolute;left:-40px;bottom:-190px;font-size:560px;line-height:1;color:rgba(255,255,255,.05)}
+.c-grid{position:relative;max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.c-grid h1{font:900 clamp(2.8rem,6vw,5.2rem)/.98 var(--font-display);margin:0 0 22px;color:#fff}
+.c-grid h1 em{color:var(--red);font-style:normal}
+.c-grid p{font-size:1.15rem;max-width:30em}
+.c-card{background:#fff;border-radius:18px;padding:52px 14px;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative}
+.c-card img{width:100%;display:block;border-radius:6px}
+.c-card b{position:absolute;font:900 30px/.9 var(--font-display);color:var(--red);text-align:center}
+.c-card b:first-child{top:10px;left:16px}.c-card b:last-child{bottom:10px;right:16px;transform:rotate(180deg)}
+.c-btn{display:inline-block;background:#fff;color:var(--charcoal);font-weight:800;padding:16px 28px;margin:8px 12px 0 0}
+.c-btn.red{background:var(--red);color:#fff}
+#before-after{background:var(--charcoal);color:#fff}#before-after h2,#before-after p{color:#fff}
+#before-after [class*=card] *{color:var(--charcoal)}
+#meet-ace{background:var(--red);color:#fff}#meet-ace h2,#meet-ace p{color:#fff}#meet-ace .eyebrow{color:#fff}#meet-ace .btn{background:#fff;color:var(--charcoal)}
+@media(max-width:800px){.c-hero{background:var(--charcoal)}.c-grid{grid-template-columns:1fr}}

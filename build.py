@@ -794,20 +794,14 @@ print("build.py scaffold loaded")
 
 # ============================================================== HOME ====
 home_body = f"""
-<section class="hero hero-split">
-  <div class="wrap hero-split-wrap">
-    <div class="hero-copy">
-      <span class="eyebrow">South Jersey's Carpet, Tile &amp; Upholstery Cleaning Experts</span>
-      <h1>Your Family's Home Deserves a Family You Can Trust</h1>
-      <p class="lede">Serving homes and businesses across South Jersey for 40+ years with deep steam extraction, EPA-certified products, and a crew that treats your home like their own. No upsells, no runaround &mdash; just honest carpet, tile and upholstery cleaning, done right the first time.</p>
-      <div class="btn-row">
-        <a href="/contact/" class="btn btn-primary">Get Free Quote</a>
-        <a href="tel:{PHONE_TEL}" class="btn btn-outline">{icon('phone')} Call {PHONE}</a>
-      </div>
+<section class="c-hero">
+  <div class="c-grid">
+    <div>
+      <h1>The <em>Ace</em> up your sleeve for clean floors.</h1>
+      <p>Carpet, tile and upholstery cleaning from a veteran-owned South Jersey family, 40+ years running. No upsells, no runaround.</p>
+      <a class="c-btn red" href="/contact/">Get Free Quote</a><a class="c-btn" href="tel:{PHONE_TEL}">Call {PHONE}</a>
     </div>
-    <div class="hero-image-wrap">
-      <img src="/images/hero-family.jpg" alt="Three generations of the Ace Cleaning Experts family" class="hero-visual hero-photo">
-    </div>
+    <div class="c-card"><b aria-hidden="true">A<br>&spades;</b><img src="/images/hero-family.jpg" alt="Three generations of the Ace Cleaning Experts family"><b aria-hidden="true">A<br>&spades;</b></div>
   </div>
 </section>
 
